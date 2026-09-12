@@ -8,7 +8,7 @@ export const env = createEnv({
      */
     server: {
         DATABASE_URL: z.string(),
-
+        AUTH_DRIZZLE_URL: z.string(),
     },
 
     /*
@@ -25,5 +25,6 @@ export const env = createEnv({
     runtimeEnv: {
         DATABASE_URL: process.env.DATABASE_URL,
         NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL,
+        AUTH_DRIZZLE_URL: process.env.AUTH_DRIZZLE_URL
     },
 });
